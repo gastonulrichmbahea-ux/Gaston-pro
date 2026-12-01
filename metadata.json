@@ -1,0 +1,6 @@
+{
+  "name": "CotePro",
+  "description": "Plateforme de pronostics sportifs en temps réel, classement des meilleurs parieurs, alertes de cotes et abonnements VIP avec paiement mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
